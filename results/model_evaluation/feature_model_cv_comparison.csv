@@ -1,0 +1,22 @@
+feature_set,model,cv_macro_f1
+Combined,Complement Naive Bayes,0.5784576233343405
+Title + Tags + About,Logistic Regression,0.5765984695197077
+Title + About,Logistic Regression,0.575630693613887
+Title + Tags + About,Linear SVM,0.5719699046547159
+Title + About,Linear SVM,0.5718156057734535
+Title + About,Complement Naive Bayes,0.5638838086468329
+Title + Tags + About,Complement Naive Bayes,0.5597738628006913
+Combined,Logistic Regression,0.5582959682341453
+Title + Tags,Logistic Regression,0.5480815450749938
+Title + Tags,Linear SVM,0.5449419067293723
+Combined,Linear SVM,0.5447964411044862
+OCR only,Complement Naive Bayes,0.5409910222405291
+OCR only,Logistic Regression,0.5341329561076191
+Title + Tags,Complement Naive Bayes,0.5333553673211258
+OCR only,Linear SVM,0.5316857633258102
+Title,Logistic Regression,0.525138642139808
+Title,Linear SVM,0.5222575484091553
+Title + OCR,Complement Naive Bayes,0.5191072432362912
+Title + OCR,Linear SVM,0.4975912030878409
+Title + OCR,Logistic Regression,0.49179348621818336
+Title,Complement Naive Bayes,0.4842004940162364

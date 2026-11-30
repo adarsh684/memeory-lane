@@ -1,0 +1,2 @@
+feature_set,model,cv_macro_f1,test_accuracy,test_precision_macro,test_recall_macro,test_macro_f1,test_weighted_f1
+Combined,Complement Naive Bayes,0.5784576233343405,0.6547619047619048,0.6071428571428572,0.5950888192267503,0.5975697057581821,0.6445275112559754
