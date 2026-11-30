@@ -59,6 +59,9 @@ The selected classifier was applied to the remaining entries in the cleaned data
 
 Overall, the findings suggest that absurdist humour has become more prominent in the documented meme entries studied, rather than both absurdist and ironic humour increasing together.
 
+## Demonstration Video
+[Watch the demonstration video](https://mahindraecolecentrale-my.sharepoint.com/:v:/g/personal/se24ucse120_mahindrauniversity_edu_in/IQBFaKh0xnsnSI0UFdaJWEK4AYZeBSu7lIAf5PMlo2DY9vs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NGXrSz)
+
 ## Repository Structure
 
 ```text
